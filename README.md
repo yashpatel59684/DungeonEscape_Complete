@@ -27,6 +27,6 @@ A first-person puzzle-escape game built in Unreal Engine 5.6. Players explore a 
 
 ## Build & Run
 Open `DungeonEscape.uproject` in Unreal Engine 5.6, or build via CLI:
-```powershell
-& "E:\Yash\Unreal\Engine\UE_5.6\Engine\Build\BatchFiles\Build.bat" DungeonEscapeEditor Win64 Development -Project="E:\Yash\Unreal\Projects\DungeonEscape_Complete\DungeonEscape.uproject" -WaitMutex -NoHotReload
+```bash
+"<UE_5.6_PATH>/Engine/Build/BatchFiles/Build.bat" DungeonEscapeEditor Win64 Development -Project="<REPO_PATH>/DungeonEscape.uproject" -WaitMutex -NoHotReload
 ```
