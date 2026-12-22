@@ -8,6 +8,10 @@
 ## Overview
 A first-person puzzle-escape game built in Unreal Engine 5.6. Players explore a medieval dungeon, collect key items (`ACollectableItem`), place them into locks (`ALock`), and trigger moving doors/platforms (`UMover`, `UTriggerComponent`) to escape. This `_Complete` version includes the `MedievalDungeon` and `StarterContent` asset packs alongside `Variant_Horror` and `Variant_Shooter` template variants.
 
+## Screenshots
+![Medieval dungeon cell and candle-lit table](Screenshots/ScreenShot00000.png)
+![Torch-lit dungeon corridor and iron gate](Screenshots/ScreenShot00001.png)
+
 ## C++ Architecture (`Source/DungeonEscape/`)
 - **Player & Core:**
   - `ADungeonEscapeCharacter` — First-person movement, Enhanced Input (`MoveInput`, `LookInput`, `Interact`), and interaction raycasting/triggering.
